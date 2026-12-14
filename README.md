@@ -1,49 +1,40 @@
-# 🏛️ Architecture Interview Questions Bangladesh — Easy CV BD | আর্কিটেকচার ইন্টারভিউ প্রশ্ন ও টিপস
+# Architecture Interview Questions Bangladesh — আর্কিটেকচার ইন্টারভিউ প্রশ্ন
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Bangladesh-0a7d42) ![Bangla + English](https://img.shields.io/badge/Bangla%20%2B%20English-Guide-blue) ![README Only](https://img.shields.io/badge/README-Only%20Demo-orange) ![No Source Code](https://img.shields.io/badge/No-Source%20Code-red)
+আর্কিটেক্ট ও ইন্টেরিয়র ডিজাইন পদের ভাইভায় **FAR, setback, BNBC** আর **আলো ও বায়ু চলাচলের ডিজাইন** থেকে প্রশ্ন আসেই, সঙ্গে portfolio নিয়ে আলোচনা। এই পেজে **architecture interview questions**-এর নমুনা ও প্রস্তুতির দিকনির্দেশনা দেওয়া হলো।
 
-**Architecture interview questions and viva tips for Bangladesh** by Easy CV BD — sample questions for architect and interior design jobs.
+👉 **[লাইভ architecture প্রশ্ন অনুশীলন করুন](https://easycvbd.com/interview-question-generator/architecture-interview-questions.php)** · [সব interview category](https://easycvbd.com/interview-question-generator/)
 
-**Easy CV BD-এর বাংলাদেশের আর্কিটেকচার ইন্টারভিউ প্রশ্ন ও ভাইভা টিপস** — আর্কিটেক্ট ও ইন্টেরিয়র ডিজাইন চাকরির নমুনা প্রশ্ন।
+## নমুনা প্রশ্ন (Sample Questions)
 
-> ✅ Public demo/SEO guide only — README only, sample questions only, no source code, no full dump. / শুধু পাবলিক ডেমো/SEO গাইড — শুধু README, শুধু নমুনা প্রশ্ন, সোর্স কোড নেই।
+1. Tell us about yourself.
+2. What is FAR, setback and BNBC?
+3. How do you design for light and ventilation?
+4. AutoCAD, SketchUp, Revit skills?
+5. How do you present a design to client?
 
-## 🔗 Links / লিংক
+## যেসব বিষয়ে প্রস্তুতি নেবেন
 
-| Item | Link |
-|---|---|
-| 👉 Live architecture questions / লাইভ আর্কিটেকচার প্রশ্ন | https://easycvbd.com/interview-question-generator/architecture-interview-questions.php |
-| 🎤 All interview categories / সব ইন্টারভিউ ক্যাটাগরি | https://easycvbd.com/interview-question-generator/ |
-| 🏠 Main site / মূল সাইট | https://easycvbd.com/ |
+- **BNBC ও বিধিমালা** — FAR, setback, অগ্নিনির্বাপণ ও ভবন বিধির মৌলিক ধারা
+- **ডিজাইন নীতি** — আলো, বায়ু চলাচল, স্থান বিন্যাস ও টেকসই উপকরণ
+- **Software** — AutoCAD, SketchUp, Revit ও rendering tool-এর দক্ষতা
+- **Portfolio** — নিজের সেরা প্রকল্পের ধারণা, চ্যালেঞ্জ ও সমাধান ব্যাখ্যা করা
 
-## 📝 Sample Questions / নমুনা প্রশ্ন
+## উত্তর দেওয়ার টিপস
 
-| # | English | বাংলা |
-|---|---|---|
-| 1 | Tell us about yourself. | আপনার সম্পর্কে বলুন। |
-| 2 | What is FAR, setback and BNBC? | FAR, সেটব্যাক ও BNBC কী? |
-| 3 | How do you design for light and ventilation? | আলো ও বায়ু চলাচলের জন্য ডিজাইন কীভাবে করেন? |
-| 4 | AutoCAD, SketchUp, Revit skills? | AutoCAD, SketchUp, Revit দক্ষতা আছে কি? |
-| 5 | How do you present a design to client? | ক্লায়েন্টের কাছে ডিজাইন কীভাবে উপস্থাপন করেন? |
+- Portfolio সঙ্গে নিন এবং প্রতিটি প্রকল্পের পেছনের চিন্তা বলতে প্রস্তুত থাকুন
+- ক্লায়েন্টের কাছে ডিজাইন উপস্থাপনার অভিজ্ঞতা উদাহরণসহ বলুন
+- ফরমাল পোশাকে আগে পৌঁছান, সংক্ষেপে ও আত্মবিশ্বাসের সঙ্গে উত্তর দিন
 
-## 💡 Interview Tips / ইন্টারভিউ টিপস
+লাইভ পেজে Fresher ও Experienced — দুই স্তরের প্রশ্ন আলাদা করে অনুশীলন করা যায়, সঙ্গে আছে MCQ mock test।
 
-| English | বাংলা |
-|---|---|
-| Revise BNBC, drawing, software and portfolio basics | BNBC, ড্রয়িং, সফটওয়্যার ও পোর্টফোলিও মৌলিক বিষয় ঝালাই করুন |
-| Formal dress, arrive early, answer short and confident | ফরমাল পোশাক, আগে পৌঁছান, সংক্ষেপে আত্মবিশ্বাসে উত্তর দিন |
+## সাধারণ প্রশ্ন
 
-## 🖼️ Screenshot / স্ক্রিনশট
+**আরও প্রশ্ন কোথায় পাব?**
+উপরের লাইভ architecture category পেজে পুরো প্রশ্নের সেট আছে।
 
-Screenshot placeholder: live page above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ পেজ উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
+**Interview-এর আগে CV ঠিক করব কীভাবে?**
+[CV Maker](https://easycvbd.com/resume) দিয়ে সাজিয়ে PDF download করুন।
 
-## 🔑 Keywords / কিওয়ার্ড
+---
 
-`architecture interview bangladesh` · `architecture viva bd` · `আর্কিটেকচার ইন্টারভিউ প্রশ্ন` · `আর্কিটেকচার ভাইভা` · `easycvbd`
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | প্রশ্ন | Answer / উত্তর |
-|---|---|---|
-| More questions? | আরও প্রশ্ন? | ✅ Open the live category page. / লাইভ ক্যাটাগরি পেজ খুলুন। |
-| Source code? | সোর্স কোড আছে কি? | ❌ No, README-only demo. / না, শুধু README ডেমো। |
+*Easy CV BD — architecture interview questions, viva tips ও career tools: [easycvbd.com](https://easycvbd.com/)*
